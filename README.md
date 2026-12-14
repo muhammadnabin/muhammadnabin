@@ -142,8 +142,6 @@ pulling live aircraft data over Wi-Fi.
 
 <img src="https://streak-stats.demolab.com?user=muhammadnabin&theme=chartreuse-dark&hide_border=true&background=0d1117&stroke=00D4AA&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadnabin&bg_color=0d1117&color=00ff41&line=00d4aa&point=ffffff&area=true&area_color=00d4aa&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
-
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%" />
