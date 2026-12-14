@@ -144,8 +144,6 @@ pulling live aircraft data over Wi-Fi.
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadnabin&bg_color=0d1117&color=00ff41&line=00d4aa&point=ffffff&area=true&area_color=00d4aa&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=muhammadnabin&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
-
 </div>
 
 <img src="assets/divider.svg" alt="" width="100%" />
