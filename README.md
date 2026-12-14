@@ -1,561 +1,129 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Muhammad Nabin</h1>
-<h3 align="center">
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Full+Stack+%26+IoT+Systems+Architect;Robotics+%26+Embedded+Systems+Engineer;Cybersecurity+%26+Penetration+Testing+Specialist;Hardware+Hacking+%26+Security+Researcher;Building+Intelligent+%26+Secure+Systems" alt="Subtitle" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&logo=statuspage&logoColor=00FF41&labelColor=0d1117&borderColor=00FF41" alt="Status" />
-  <img src="https://img.shields.io/badge/NEURAL_NETWORK-ACTIVE-00FF41?style=for-the-badge&logo=tensorflow&logoColor=00FF41&labelColor=0d1117" alt="Neural Network" />
-  <img src="https://img.shields.io/badge/SECURITY-LEVEL_5-00FF41?style=for-the-badge&logo=security&logoColor=00FF41&labelColor=0d1117" alt="Security" />
-  <a href="https://komarev.com/ghpvc/?username=muhammadnabin">
-    <img src="https://komarev.com/ghpvc/?username=muhammadnabin&label=VISITORS&color=00FF41&style=for-the-badge&labelColor=0d1117" alt="Profile Views" />
-  </a>
-</p>
-
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-</div>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=16&pause=1000&color=00FF41&center=true&vCenter=true&width=1000&lines=01001101+01010101+01001000+01000001+01001101+01001101+01000001+01000100;▓▓▓▓▓+NEURAL+PATHWAYS+CONNECTING+▓▓▓▓▓;QUANTUM+ENCRYPTION+ENABLED+🔐+SECURE+CHANNEL+ESTABLISHED" alt="Matrix Rain" />
+<img src="assets/avatar.svg" alt="Muhammad Nabin" width="170" />
+
+# Muhammad Nabin
+
+### Robotics, Aviation and Embedded Systems Researcher
+
+<a href="https://github.com/muhammadnabin">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=760&lines=Robotics+%7C+Aviation+%7C+Embedded+Systems;ESP32+%C2%B7+STM32+%C2%B7+Drones+%C2%B7+IoT;Hardware+Security+%26+Cybersecurity;Founder+of+The+Tech+Mortal" alt="Roles" />
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/Dhaka-Bangladesh-00FF41?style=for-the-badge&labelColor=0d1117" alt="Dhaka, Bangladesh" />
+  <img src="https://img.shields.io/badge/Building_since-2018-00D4AA?style=for-the-badge&labelColor=0d1117" alt="Building since 2018" />
+  <img src="https://img.shields.io/badge/The_Tech_Mortal-Founder-00FF41?style=for-the-badge&labelColor=0d1117" alt="The Tech Mortal" />
 </p>
 
----
+> **Don't just use technology. Understand it. Build it. Improve it.**
+> **Create something that didn't exist before.**
 
-## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="30"> SYSTEM INITIALIZATION PROTOCOL
-
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-```css
-╭─────────────────────────────────────────────╮
-│ > ACCESSING MAINFRAME...          [✓]      │
-│ > LOADING NEURAL PROFILE...        [✓]      │
-│ > DECRYPTING DATA STREAMS...       [✓]      │
-│ > ESTABLISHING SECURE CONNECTION.. [✓]      │
-│ > STATUS: ✓ OPERATIONAL                     │
-╰─────────────────────────────────────────────╯
-```
-
-**[CLASSIFIED INTEL]** I'm a **Full Stack Developer**, **IoT Systems Architect**, and **Cybersecurity Specialist** operating at the nexus of software engineering, hardware security, and embedded systems intelligence. My mission: architecting bulletproof solutions that merge cutting-edge technology with military-grade security protocols.
-
-**[CLEARANCE LEVEL: OMEGA]** From quantum-resistant cryptography to autonomous robotic warfare systems, I engineer the impossible. My expertise spans the entire digital battlefield—infiltrating networks, reverse-engineering hardware, and building impenetrable fortress architectures.
-
-**[CORE DIRECTIVE]** Push technological boundaries. Break what can't be broken. Build what shouldn't exist. Secure everything.
-
-<br clear="right"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=14&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=⚡+NEURAL+LINK+ESTABLISHED+⚡;🔐+256-BIT+ENCRYPTION+ACTIVE+🔐;🌊+DATA+STREAMS+FLOWING+🌊;✨+QUANTUM+PROCESSORS+ONLINE+✨" alt="Status Bar" />
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
 </div>
 
 ---
 
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30"> OPERATIONAL DOMAINS
+## `> whoami`
 
-<table align="center">
-<tr>
-<td width="50%" valign="top">
+I'm **Nabin** — an independent robotics, embedded systems and hardware
+security researcher from Bangladesh, building under **The Tech Mortal**
+since 2018. I study **B.Sc. Engg. in Software Engineering** at
+**Daffodil International University**, where I'm an **Executive Member of
+the DIU Robotics Club** and a **Technical Trainer at the DIU IoT Lab**.
 
-### 💻 `[CYBER_WARFARE_MODULE]`
-```yaml
-CLASSIFICATION: TOP SECRET
-CAPABILITIES:
-  - Advanced Full Stack Development
-  - Quantum-Resistant Architecture  
-  - Real-Time Combat Systems
-  - GraphQL Neural Networks
-  - Cloud Weapon Deployment
-  - PWA Stealth Applications
-STATUS: █████████░ 90% ARMED
-```
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 `[ROBOTICS_AI_MATRIX]`
-```yaml
-CLASSIFICATION: RESTRICTED
-CAPABILITIES:
-  - Industrial IoT Infiltration
-  - Autonomous Drone Systems
-  - Neural Sensor Fusion
-  - Edge Computing Warfare
-  - M2M Communication Grid
-  - Predictive AI Analytics
-STATUS: █████████░ 95% ONLINE
-```
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔒 `[SECURITY_PROTOCOL_X]`
-```yaml
-CLASSIFICATION: EYES ONLY
-CAPABILITIES:
-  - Network Infiltration Ops
-  - Hardware Backdoor Research
-  - Zero-Day Exploitation
-  - Fortress Architecture Design
-  - Advanced Threat Modeling
-  - DevSecOps Automation
-STATUS: ██████████ 100% ENGAGED
-```
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ `[EMBEDDED_SYSTEMS_CORE]`
-```yaml
-CLASSIFICATION: CONFIDENTIAL
-CAPABILITIES:
-  - MCU Deep Programming
-  - RTOS Combat Ready Systems
-  - Firmware Reverse Engineering
-  - Hardware Integration Warfare
-  - Protocol Interception (I2C/SPI)
-  - Low-Level System Exploitation
-STATUS: █████████░ 92% DEPLOYED
-```
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=▓▓▓+SYSTEMS+OPERATIONAL+▓▓▓;▓▓▓+ALL+MODULES+ARMED+▓▓▓;▓▓▓+READY+FOR+DEPLOYMENT+▓▓▓" alt="Module Status" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</p>
-
----
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> NEURAL NETWORK ANALYTICS
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadnabin&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&include_all_commits=true&cache_seconds=86400&bg_color=0d1117&title_color=00FF41&text_color=00FF41&icon_color=00FF41" alt="GitHub Stats" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=muhammadnabin&theme=chartreuse-dark&hide_border=true&cache_seconds=86400&background=0d1117&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakNum=00FF41&sideNums=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=008F11" alt="GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=📊+ANALYZING+CODE+PATTERNS+📊;🔍+TRACKING+CONTRIBUTIONS+🔍;📈+CALCULATING+EFFICIENCY+📈;⚡+PERFORMANCE+OPTIMAL+⚡" alt="Analytics Status" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadnabin&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=8&cache_seconds=86400&bg_color=0d1117&title_color=00FF41&text_color=00FF41" alt="Top Languages" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=muhammadnabin&theme=github_dark&utcOffset=6" alt="Productive Time" width="49%" />
-</p>
-
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadnabin&theme=github-compact&hide_border=true&cache_seconds=86400&bg_color=0d1117&color=00FF41&line=00D4AA&point=00FF41&area=true&area_color=00FF41" alt="Activity Graph" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=✨+ACTIVITY+GRAPH+RENDERED+✨;💚+CONTRIBUTION+STREAM+ACTIVE+💚;🌊+DATA+FLOWING+SMOOTHLY+🌊" alt="Graph Status" />
-</p>
-
-<div align="center">
-</div>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-</p>
-
----
-
-## <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="30"> PROGRAMMING LANGUAGES `[NEURAL_CORE]`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,python,java,cpp,c,cs,php&theme=dark" />
-</p>
-
-```
-[████████████████████████████████████] JavaScript  - MASTERY LEVEL: 95%
-[████████████████████████████████████] TypeScript  - MASTERY LEVEL: 93%
-[████████████████████████████████████] Python      - MASTERY LEVEL: 90%
-[████████████████████████████████░░░] Java        - MASTERY LEVEL: 85%
-[████████████████████████████████████] C++         - MASTERY LEVEL: 92%
-[████████████████████████████████░░░] C           - MASTERY LEVEL: 88%
-[████████████████████████████████░░░] C#          - MASTERY LEVEL: 82%
-[████████████████████████████░░░░░░] PHP         - MASTERY LEVEL: 78%
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=🔢+8+LANGUAGES+LOADED+INTO+NEURAL+CORE+🔢;⚡+MULTILINGUAL+PROGRAMMING+MATRIX+ACTIVE+⚡;🧠+SYNTAX+PATTERNS+OPTIMIZED+🧠" alt="Language Status" />
-</p>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="30"> FRONTEND WARFARE `[UI_COMBAT_SYSTEM]`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,tailwind,bootstrap,sass&theme=dark" />
-</p>
-
-```diff
-+ REACT.JS          → [WEAPON_GRADE] Neural Interface Constructor
-+ NEXT.JS           → [STEALTH_MODE] Server-Side Infiltration Framework
-+ REDUX             → [MIND_CONTROL] State Management Nexus
-+ HTML5 / CSS3      → [FOUNDATION] Digital Fortress Architecture
-+ TAILWIND CSS      → [RAPID_DEPLOY] Tactical Styling Framework
-+ BOOTSTRAP         → [LEGACY_OPS] Battle-Tested UI Arsenal
-+ SASS              → [ADVANCED] Modular Style Warfare
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=🎨+FRONTEND+ARSENAL+LOADED+🎨;💎+UI/UX+WEAPONS+ARMED+💎;✨+INTERFACE+SYSTEMS+READY+✨" alt="Frontend Status" />
-</p>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="30"> BACKEND FORTRESS `[SERVER_DOMINANCE]`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,django,graphql,nestjs&theme=dark" />
-</p>
-
-```javascript
-const backendArsenal = {
-  nodejs: "⚡ Asynchronous Event-Driven Warfare Engine",
-  express: "🛡️ Minimalist Fortress Framework", 
-  django: "🐍 Python-Powered Security Bastion",
-  graphql: "🔮 Query Language Neural Network",
-  nestjs: "🏰 Enterprise-Grade Combat Architecture"
-};
-
-// >> DEPLOYMENT STATUS: ALL SYSTEMS ARMED
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=🏰+BACKEND+FORTRESS+SECURED+🏰;⚡+API+ENDPOINTS+ACTIVE+⚡;🔐+SERVER+DEFENSES+ONLINE+🔐" alt="Backend Status" />
-</p>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="30"> DATABASE MATRIX `[DATA_VAULT]`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,sqlite&theme=dark" />
-</p>
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│ DATABASE            │ STATUS      │ ENCRYPTION  │ UPTIME    │
-├─────────────────────────────────────────────────────────────┤
-│ MongoDB             │ 🟢 ACTIVE   │ AES-256     │ 99.99%    │
-│ MySQL               │ 🟢 ACTIVE   │ TLS 1.3     │ 99.95%    │
-│ PostgreSQL          │ 🟢 ACTIVE   │ MILITARY    │ 99.97%    │
-│ Redis               │ 🟢 ACTIVE   │ SSL/TLS     │ 99.98%    │
-│ SQLite              │ 🟢 ACTIVE   │ ENCRYPTED   │ 100.00%   │
-└─────────────────────────────────────────────────────────────┘
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=💾+5+DATABASE+SYSTEMS+ONLINE+💾;🔒+ALL+DATA+ENCRYPTED+🔒;📊+QUERIES+OPTIMIZED+📊" alt="Database Status" />
-</p>
-
----
-
-## <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="30"> DEVOPS COMMAND CENTER `[DEPLOYMENT_OPS]`
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,gcp,aws,jenkins,git,github,linux&theme=dark" />
-</p>
+My work lives where software meets hardware: custom firmware, flight
+controllers, radio modules and the tools around them. If it has a chip,
+an antenna or a rotor, I've probably opened it up to see how it works.
 
 ```yaml
-OPERATION: CONTINUOUS_DEPLOYMENT
-├─ Docker          : [████████████████████] Container Warfare Ready
-├─ Kubernetes      : [████████████████████] Orchestration Online
-├─ Google Cloud    : [████████████████████] Cloud Fortress Active
-├─ AWS             : [████████████████████] Amazon Arsenal Loaded
-├─ Jenkins         : [████████████████████] CI/CD Pipeline Armed
-├─ Git/GitHub      : [████████████████████] Version Control Matrix
-└─ Linux           : [████████████████████] Command Terminal Live
-
-DEPLOYMENT_READINESS: ████████████████████████ 100%
+focus:
+  - Autonomous & racing drones, fixed-wing aircraft
+  - Embedded firmware — ESP32 / ESP32-S3 / ESP32-C5 / STM32 / RP2350
+  - Hardware security & penetration-testing devices
+  - IoT systems, PCB design and 3D-printed enclosures
+currently:
+  - Custom Flipper Zero–style GPIO modules
+  - Bruce firmware for ESP32 boards (NM-CYD-C5 + RF-HAT)
+  - Mortal Web Flasher — flash ESP boards from the browser
 ```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=🚀+DEVOPS+PIPELINE+ACTIVE+🚀;☁️+CLOUD+INFRASTRUCTURE+DEPLOYED+☁️;🐳+CONTAINERS+ORCHESTRATED+🐳" alt="DevOps Status" />
-</p>
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="30"> IoT & EMBEDDED SYSTEMS `[HARDWARE_CONTROL]`
+## `> what_i_build`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark" />
-  <img src="https://raw.githubusercontent.com/homarr-labs/dashboard-icons/049feeedd58e2eb4cf24fff5950bba96e1631fd8/svg/espressif.svg" alt="ESP32" width="48" height="48" style="margin: 4px;" />
-</p>
-
-```
-╔═══════════════════════════════════════════════════════════════╗
-║  HARDWARE HACKING TERMINAL - EMBEDDED SYSTEMS CONTROL         ║
-╠═══════════════════════════════════════════════════════════════╣
-║  > ARDUINO_FRAMEWORK     : [✓] COMPROMISED & CONTROLLED       ║
-║  > RASPBERRY_PI_CLUSTER  : [✓] BOTNET READY                   ║
-║  > ESP32_WIFI_MESH       : [✓] WIRELESS INFILTRATION ACTIVE   ║
-║  > UART_INTERFACE        : [✓] SERIAL BACKDOOR INSTALLED      ║
-║  > I2C_BUS               : [✓] DEVICE ENUMERATION COMPLETE    ║
-║  > SPI_PROTOCOL          : [✓] FIRMWARE EXTRACTION READY      ║
-╚═══════════════════════════════════════════════════════════════╝
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=🤖+IoT+DEVICES+CONNECTED+🤖;⚙️+EMBEDDED+SYSTEMS+PWNED+⚙️;📡+HARDWARE+PROTOCOLS+INTERCEPTED+📡" alt="IoT Status" />
-</p>
+| Domain | In practice |
+|---|---|
+| 🛩️ **Aviation** | S500 quadcopters, 3D-printed Titan Hammerhead airframes, Pixhawk / STM32F411 flight controllers, ArduPilot & INAV |
+| 🤖 **Robotics** | Line-following and obstacle-avoiding robots, Bluetooth-controlled cars, ESP32 voice assistant |
+| 📡 **Radio & IoT** | nRF24L01+, CC1101, LoRa, DroneBridge — custom GPIO modules for Flipper Zero–style devices |
+| 🔐 **Hardware security** | Bruce firmware, Kali NetHunter, penetration-testing gadgets, firmware research |
+| 🛠️ **Making** | PCB design, 3D printing in PLA / PLA+ / PETG / TPU, custom enclosures and battery mounts |
 
 ---
 
-## <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="30"> DEVELOPMENT TOOLS `[TACTICAL_GEAR]`
+## `> featured`
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,vim,postman,figma&theme=dark" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=🛠️+DEVELOPMENT+TOOLS+LOADED+🛠️;⚡+IDE+SYSTEMS+OPTIMIZED+⚡;🎨+DESIGN+TOOLS+READY+🎨" alt="Tools Status" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</p>
+- **[Mortal Web Flasher](https://mortalwebflasher.pages.dev)** — flash
+  ESP32-family boards straight from the browser over Web Serial, with a
+  built-in terminal. React + Vite + Cloudflare.
+- **[Bruce Firmware](https://github.com/muhammadnabin/Bruce_Firmware)** —
+  my ESP32 firmware work, tuned for the NM-CYD-C5 + NM-RF-HAT combo.
+- **FlyRadar32** — an ESP32 desktop flight radar with a small display,
+  pulling live aircraft data over Wi-Fi.
 
 ---
 
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30"> ACHIEVEMENT MATRIX `[BATTLE_HONORS]`
+## `> stack`
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║         COMMENDATIONS & COMBAT DECORATIONS                   ║
-║    [CLASSIFIED ACHIEVEMENTS - CLEARANCE LEVEL: OMEGA]        ║
-╚══════════════════════════════════════════════════════════════╝
-```
+**Embedded & hardware**
 
-</div>
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,linux&theme=dark" alt="Embedded stack" />
+<img src="https://img.shields.io/badge/ESP32-00FF41?style=for-the-badge&logo=espressif&logoColor=white&labelColor=0d1117" alt="ESP32" />
+<img src="https://img.shields.io/badge/STM32-00D4AA?style=for-the-badge&logo=stmicroelectronics&logoColor=white&labelColor=0d1117" alt="STM32" />
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muhammadnabin&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=15&margin-h=15" alt="GitHub Trophies" />
-</p>
+**Software & web**
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=muhammadnabin&theme=matrix&no-frame=true&no-bg=true&row=1&column=7&margin-w=15&margin-h=15&rank=SECRET,SSS,SS,S,AAA,AA,A" alt="More Trophies" />
-</p>
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,vite,git,github,vscode&theme=dark" alt="Software stack" />
 
-<div align="center">
-
-```
-🏆 ELITE OPERATOR STATUS ACHIEVED
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-⭐ 100+ Successful Operations Completed
-⭐ Zero System Vulnerabilities Detected
-⭐ Maximum Security Clearance Maintained
-⭐ Neural Network Operating at Peak Efficiency
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
-</div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=🏆+ACHIEVEMENTS+UNLOCKED+🏆;⭐+ELITE+STATUS+CONFIRMED+⭐;💎+LEGENDARY+RANK+ACHIEVED+💎" alt="Achievement Status" />
-</p>
-
----
-
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> CONTRIBUTION WARFARE `[COMMIT_HISTORY]`
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
-
-```
-      REAL-TIME CONTRIBUTION ANALYSIS
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-  ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
-  > COMMITS: CLASSIFIED
-  > IMPACT: MAXIMUM
-  > FREQUENCY: DAILY OPERATIONS
-  > MISSION SUCCESS RATE: 99.9%
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=📊+TRACKING+CONTRIBUTION+PATTERNS+📊;🔥+COMMIT+STREAK+MAINTAINED+🔥;💚+GREEN+SQUARES+MULTIPLYING+💚" alt="Contribution Status" />
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="30"> SECURE COMMUNICATION CHANNELS
-
-<div align="center">
-  <p align="center"><a href="muhammadnabin" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="muhammadnabin" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Twitter.svg" alt="Twitter" width="40" height="40" style="margin: 0 8px;"/></a> <a href="muhammadnabin" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Youtube.svg" alt="Youtube" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:muhammadnabin.dev@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a> <a href="muhammadnabin" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/WWW.svg" alt="Website" width="40" height="40" style="margin: 0 8px;"/></a></p>
-</div>
-
-
----
-
-## <img src="https://media.giphy.com/media/7j2hfyeVcDtf2/giphy.gif" width="30"> CLASSIFIED INTEL `[SYSTEM_QUOTES]`
-
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&border=true&borderColor=00FF41" alt="Random Dev Quote"/>
-</p>
+## `> github_stats`
 
 <div align="center">
 
-```
-╔═══════════════════════════════════════════════════════════════════════╗
-║                                                                       ║
-║  "Real developers don't fear errors...                               ║
-║   they fear 'it works on my machine'"                                ║
-║                                                                       ║
-║  — CLASSIFIED MESSAGE FROM THE MAINFRAME                             ║
-║                                                                       ║
-║  "In the digital battlefield, code is the weapon,                    ║
-║   security is the shield, and innovation is the strategy."           ║
-║                                                                       ║
-║  — MUHAMMAD NABIN [SYSTEM ARCHITECT v1.0]                            ║
-║                                                                       ║
-╚═══════════════════════════════════════════════════════════════════════╝
-```
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadnabin&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadnabin&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9" alt="Top languages" />
 
-</div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00D4AA&center=true&vCenter=true&width=900&lines=💭+WISDOM+FROM+THE+MATRIX+💭;🧠+DEVELOPER+PHILOSOPHY+LOADED+🧠;✨+INSPIRATION+PROTOCOLS+ACTIVE+✨" alt="Quote Status" />
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/VgCDAzcKvsR6OM0uWg/giphy.gif" width="30"> MISSION CONTROL `[ACTIVE_PROJECTS]`
+## `> connect`
 
 <div align="center">
 
-```
-┌──────────────────────────────────────────────────────────────┐
-│  🎯 CURRENT OPERATIONS - MISSION CRITICAL                    │
-├──────────────────────────────────────────────────────────────┤
-│                                                              │
-│  ⚡ PROJECT ALPHA: Next-Gen IoT Security Framework          │
-│     STATUS: [████████████░░░░░░░░] 65% COMPLETE             │
-│     CLASSIFICATION: TOP SECRET                               │
-│                                                              │
-│  🤖 PROJECT BETA: Autonomous Robotics System                │
-│     STATUS: [██████████████░░░░░░] 75% COMPLETE             │
-│     CLASSIFICATION: RESTRICTED                               │
-│                                                              │
-│  🔐 PROJECT GAMMA: Hardware Penetration Suite               │
-│     STATUS: [██████████████████░░] 90% COMPLETE             │
-│     CLASSIFICATION: EYES ONLY                                │
-│                                                              │
-│  🌐 PROJECT DELTA: Full Stack AI Integration                │
-│     STATUS: [████████████████████] 100% DEPLOYED            │
-│     CLASSIFICATION: OPERATIONAL                              │
-│                                                              │
-└──────────────────────────────────────────────────────────────┘
-```
+<a href="https://www.youtube.com/@TheTechMortal"><img src="https://img.shields.io/badge/YouTube-The_Tech_Mortal-00FF41?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — The Tech Mortal" /></a>
+<a href="https://www.youtube.com/@Muhammad_Nabin"><img src="https://img.shields.io/badge/YouTube-Muhammad_Nabin-00D4AA?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — Muhammad Nabin" /></a>
+<a href="https://www.instagram.com/naabin.__/"><img src="https://img.shields.io/badge/Instagram-naabin.__-00FF41?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
+<a href="https://www.facebook.com/muhammadnabinn"><img src="https://img.shields.io/badge/Facebook-muhammadnabinn-00D4AA?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0d1117" alt="Facebook" /></a>
+<a href="https://www.linkedin.com/in/mdgolammurshalin/"><img src="https://img.shields.io/badge/LinkedIn-mdgolammurshalin-00FF41?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+<a href="mailto:muhammadnabin.me@gmail.com"><img src="https://img.shields.io/badge/Email-muhammadnabin.me%40gmail.com-00D4AA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 
 </div>
 
-<table align="center">
-<tr>
-<td align="center" width="33%">
-
-### 🚀 IN DEVELOPMENT
-```yaml
-- Quantum Cryptography
-- Edge AI Computing
-- Neural Net Security
-- Blockchain IoT
-```
-
-</td>
-<td align="center" width="33%">
-
-### ⚡ DEPLOYED
-```yaml
-- Smart Home Systems
-- Security Audit Tools
-- Robot Control APIs
-- Cloud Infrastructure
-```
-
-</td>
-<td align="center" width="33%">
-
-### 🔮 RESEARCH
-```yaml
-- Zero Trust Networks
-- Hardware Backdoors
-- AI-Powered Defense
-- Quantum Computing
-```
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=12&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=🎯+4+ACTIVE+MISSIONS+🎯;⚡+PROJECTS+IN+PROGRESS+⚡;🚀+INNOVATION+PIPELINE+FULL+🚀" alt="Project Status" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="1000">
-</p>
 ---
 
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="30"> SYSTEM SIGNATURE `[AUTHORIZATION_COMPLETE]`
-
 <div align="center">
 
-```
-╔═══════════════════════════════════════════════════════════════════════╗
-║                                                                       ║
-║                      MUHAMMAD NABIN                                   ║
-║                 [SYSTEM ARCHITECT v1.0]                               ║
-║                                                                       ║
-║            "Engineering Tomorrow's Security Today"                    ║
-║                                                                       ║
-║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
-║                                                                       ║
-║  📡 SIGNAL: STRONG          🔋 POWER: OPTIMAL                        ║
-║  🛡️ SECURITY: MAXIMUM       ⚡ STATUS: ONLINE                        ║
-║  🎯 MISSION: ACTIVE         🔐 ENCRYPTED: YES                        ║
-║                                                                       ║
-╚═══════════════════════════════════════════════════════════════════════╝
+```text
+$ ./nabin --status
+> systems operational · always building
 ```
 
+**Muhammad Nabin** · The Tech Mortal · Dhaka, Bangladesh
+
 </div>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=14&pause=1000&color=00FF41&center=true&vCenter=true&width=800&lines=⚡+THANK+YOU+FOR+ACCESSING+THE+MAINFRAME+⚡;🔐+SECURE+CONNECTION+MAINTAINED+🔐;🚀+INNOVATION+NEVER+SLEEPS+🚀;💻+CODE+%7C+CREATE+%7C+SECURE+%7C+REPEAT+💻;🌐+BUILDING+THE+FUTURE%2C+ONE+COMMIT+AT+A+TIME+🌐" alt="Footer Typing" />
-</p>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" alt="Bottom Line" width="100%" />
-</div>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:00D4AA,100:00FF41&height=150&section=footer&text=SESSION%20TERMINATED&fontSize=30&fontColor=00FF41&animation=twinkling&fontAlignY=70" width="100%"/>
-</p>
