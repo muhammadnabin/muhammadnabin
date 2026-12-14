@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="46" viewBox="0 0 1200 46">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#00ff41" stop-opacity="0"/><stop offset=".5" stop-color="#00d4aa"/><stop offset="1" stop-color="#00ff41" stop-opacity="0"/></linearGradient>
+<style>.w{animation:w 6s ease-in-out infinite alternate}@keyframes w{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+.d{animation:d 2.6s linear infinite}@keyframes d{to{stroke-dashoffset:-60}}</style></defs>
+<path class="w" d="M-40 26 Q160 4 360 24 T760 24 T1240 20" fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<path class="d" d="M60 36 H1140" stroke="#00ff41" stroke-opacity=".5" stroke-width="2" stroke-dasharray="14 16" stroke-linecap="round"/>
+<circle cx="600" cy="23" r="6" fill="#00ff41"><animate attributeName="r" values="5;9;5" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;.4;1" dur="1.8s" repeatCount="indefinite"/></circle>
+</svg>

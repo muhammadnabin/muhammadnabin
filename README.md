@@ -1,19 +1,34 @@
 <div align="center">
 
-<img src="assets/avatar.svg" alt="Muhammad Nabin" width="170" />
+<img src="assets/banner.svg" alt="Muhammad Nabin — The Tech Mortal" width="100%" />
+
+<img src="assets/avatar.svg" alt="Muhammad Nabin" width="330" />
 
 # Muhammad Nabin
 
 ### Robotics, Aviation and Embedded Systems Researcher
 
 <a href="https://github.com/muhammadnabin">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=00FF41&center=true&vCenter=true&width=760&lines=Robotics+%7C+Aviation+%7C+Embedded+Systems;ESP32+%C2%B7+STM32+%C2%B7+Drones+%C2%B7+IoT;Hardware+Security+%26+Cybersecurity;Founder+of+The+Tech+Mortal" alt="Roles" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=00FF41&center=true&vCenter=true&width=820&lines=Robotics+%7C+Aviation+%7C+Embedded+Systems;ESP32+%C2%B7+STM32+%C2%B7+Drones+%C2%B7+IoT;Hardware+Security+%26+Cybersecurity;Founder+of+The+Tech+Mortal;Building+since+2018" alt="Roles" />
 </a>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Dhaka-Bangladesh-00FF41?style=for-the-badge&labelColor=0d1117" alt="Dhaka, Bangladesh" />
   <img src="https://img.shields.io/badge/Building_since-2018-00D4AA?style=for-the-badge&labelColor=0d1117" alt="Building since 2018" />
   <img src="https://img.shields.io/badge/The_Tech_Mortal-Founder-00FF41?style=for-the-badge&labelColor=0d1117" alt="The Tech Mortal" />
+  <img src="https://komarev.com/ghpvc/?username=muhammadnabin&style=for-the-badge&color=00d4aa&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/@TheTechMortal"><img src="https://img.shields.io/badge/YouTube-The_Tech_Mortal-00FF41?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — The Tech Mortal" /></a>
+  <a href="https://www.youtube.com/@Muhammad_Nabin"><img src="https://img.shields.io/badge/YouTube-Muhammad_Nabin-00D4AA?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — Muhammad Nabin" /></a>
+  <a href="https://www.instagram.com/naabin.__/"><img src="https://img.shields.io/badge/Instagram-naabin.__-00FF41?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.facebook.com/muhammadnabinn"><img src="https://img.shields.io/badge/Facebook-muhammadnabinn-00D4AA?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0d1117" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/mdgolammurshalin/"><img src="https://img.shields.io/badge/LinkedIn-mdgolammurshalin-00FF41?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:muhammadnabin.me@gmail.com"><img src="https://img.shields.io/badge/Email-muhammadnabin.me%40gmail.com-00D4AA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
 </p>
 
 > **Don't just use technology. Understand it. Build it. Improve it.**
@@ -21,7 +36,7 @@
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## `> whoami`
 
@@ -47,7 +62,7 @@ currently:
   - Mortal Web Flasher — flash ESP boards from the browser
 ```
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## `> what_i_build`
 
@@ -59,19 +74,40 @@ currently:
 | 🔐 **Hardware security** | Bruce firmware, Kali NetHunter, penetration-testing gadgets, firmware research |
 | 🛠️ **Making** | PCB design, 3D printing in PLA / PLA+ / PETG / TPU, custom enclosures and battery mounts |
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## `> featured`
 
-- **[Mortal Web Flasher](https://mortalwebflasher.pages.dev)** — flash
-  ESP32-family boards straight from the browser over Web Serial, with a
-  built-in terminal. React + Vite + Cloudflare.
-- **[Bruce Firmware](https://github.com/muhammadnabin/Bruce_Firmware)** —
-  my ESP32 firmware work, tuned for the NM-CYD-C5 + NM-RF-HAT combo.
-- **FlyRadar32** — an ESP32 desktop flight radar with a small display,
-  pulling live aircraft data over Wi-Fi.
+<div align="center">
 
----
+<a href="https://mortalwebflasher.pages.dev">
+  <img src="https://img.shields.io/badge/Mortal_Web_Flasher-LIVE-00FF41?style=for-the-badge&logo=espressif&logoColor=white&labelColor=0d1117" alt="Mortal Web Flasher — live" />
+</a>
+
+**[Mortal Web Flasher](https://mortalwebflasher.pages.dev)** — flash
+ESP32-family boards straight from the browser over Web Serial, with a
+built-in terminal. React + Vite + Cloudflare.
+
+**FlyRadar32** — an ESP32 desktop flight radar with a small display,
+pulling live aircraft data over Wi-Fi.
+
+<a href="https://github.com/muhammadnabin/32_MusicBox">
+  <img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=muhammadnabin&repo=32_MusicBox&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="32_MusicBox" />
+</a>
+<a href="https://github.com/muhammadnabin/xiaozhi-ai-chatbot">
+  <img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=muhammadnabin&repo=xiaozhi-ai-chatbot&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="xiaozhi-ai-chatbot" />
+</a>
+
+<a href="https://github.com/muhammadnabin/MortalStream">
+  <img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=muhammadnabin&repo=MortalStream&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="MortalStream" />
+</a>
+<a href="https://github.com/muhammadnabin/Simon-Says-Arduino-Game">
+  <img height="130" src="https://github-readme-stats.vercel.app/api/pin/?username=muhammadnabin&repo=Simon-Says-Arduino-Game&theme=chartreuse-dark&hide_border=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="Simon-Says-Arduino-Game" />
+</a>
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## `> stack`
 
@@ -79,51 +115,75 @@ currently:
 
 **Embedded & hardware**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,linux&theme=dark" alt="Embedded stack" />
-<img src="https://img.shields.io/badge/ESP32-00FF41?style=for-the-badge&logo=espressif&logoColor=white&labelColor=0d1117" alt="ESP32" />
-<img src="https://img.shields.io/badge/STM32-00D4AA?style=for-the-badge&logo=stmicroelectronics&logoColor=white&labelColor=0d1117" alt="STM32" />
+<img src="https://skillicons.dev/icons?i=c,cpp,arduino,raspberrypi,linux&theme=dark&perline=10" alt="Embedded stack" />
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ESP32-00FF41?style=for-the-badge&logo=espressif&logoColor=white&labelColor=0d1117" alt="ESP32" />
+  <img src="https://img.shields.io/badge/STM32-00D4AA?style=for-the-badge&logo=stmicroelectronics&logoColor=white&labelColor=0d1117" alt="STM32" />
+  <img src="https://img.shields.io/badge/RP2350-00FF41?style=for-the-badge&logo=raspberrypi&logoColor=white&labelColor=0d1117" alt="RP2350" />
+  <img src="https://img.shields.io/badge/ArduPilot-00D4AA?style=for-the-badge&labelColor=0d1117" alt="ArduPilot" />
+  <img src="https://img.shields.io/badge/INAV-00FF41?style=for-the-badge&labelColor=0d1117" alt="INAV" />
+</p>
 
 **Software & web**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,vite,git,github,vscode&theme=dark" alt="Software stack" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,vite,git,github,vscode&theme=dark&perline=10" alt="Software stack" />
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## `> github_stats`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadnabin&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadnabin&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9" alt="Top languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadnabin&show_icons=true&theme=chartreuse-dark&hide_border=true&count_private=true&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9&icon_color=00D4AA" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadnabin&layout=compact&theme=chartreuse-dark&hide_border=true&langs_count=6&bg_color=0d1117&title_color=00FF41&text_color=c9d1d9" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com?user=muhammadnabin&theme=chartreuse-dark&hide_border=true&background=0d1117&stroke=00D4AA&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=c9d1d9&dates=c9d1d9" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadnabin&bg_color=0d1117&color=00ff41&line=00d4aa&point=ffffff&area=true&area_color=00d4aa&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="100%" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=muhammadnabin&theme=matrix&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" alt="GitHub trophies" />
 
 </div>
 
----
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## `> contribution_snake`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/muhammadnabin/muhammadnabin/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/muhammadnabin/muhammadnabin/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/muhammadnabin/muhammadnabin/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<img src="assets/divider.svg" alt="" width="100%" />
 
 ## `> connect`
 
 <div align="center">
 
-<a href="https://www.youtube.com/@TheTechMortal"><img src="https://img.shields.io/badge/YouTube-The_Tech_Mortal-00FF41?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — The Tech Mortal" /></a>
-<a href="https://www.youtube.com/@Muhammad_Nabin"><img src="https://img.shields.io/badge/YouTube-Muhammad_Nabin-00D4AA?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — Muhammad Nabin" /></a>
-<a href="https://www.instagram.com/naabin.__/"><img src="https://img.shields.io/badge/Instagram-naabin.__-00FF41?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
-<a href="https://www.facebook.com/muhammadnabinn"><img src="https://img.shields.io/badge/Facebook-muhammadnabinn-00D4AA?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0d1117" alt="Facebook" /></a>
-<a href="https://www.linkedin.com/in/mdgolammurshalin/"><img src="https://img.shields.io/badge/LinkedIn-mdgolammurshalin-00FF41?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
-<a href="mailto:muhammadnabin.me@gmail.com"><img src="https://img.shields.io/badge/Email-muhammadnabin.me%40gmail.com-00D4AA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+<p align="center">
+  <a href="https://www.youtube.com/@TheTechMortal"><img src="https://img.shields.io/badge/YouTube-The_Tech_Mortal-00FF41?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — The Tech Mortal" /></a>
+  <a href="https://www.youtube.com/@Muhammad_Nabin"><img src="https://img.shields.io/badge/YouTube-Muhammad_Nabin-00D4AA?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0d1117" alt="YouTube — Muhammad Nabin" /></a>
+  <a href="https://www.instagram.com/naabin.__/"><img src="https://img.shields.io/badge/Instagram-naabin.__-00FF41?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" /></a>
+</p>
 
-</div>
+<p align="center">
+  <a href="https://www.facebook.com/muhammadnabinn"><img src="https://img.shields.io/badge/Facebook-muhammadnabinn-00D4AA?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0d1117" alt="Facebook" /></a>
+  <a href="https://www.linkedin.com/in/mdgolammurshalin/"><img src="https://img.shields.io/badge/LinkedIn-mdgolammurshalin-00FF41?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117" alt="LinkedIn" /></a>
+  <a href="mailto:muhammadnabin.me@gmail.com"><img src="https://img.shields.io/badge/Email-muhammadnabin.me%40gmail.com-00D4AA?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117" alt="Email" /></a>
+</p>
 
----
-
-<div align="center">
-
-```text
-$ ./nabin --status
-> systems operational · always building
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=3000&pause=1200&color=00D4AA&center=true&vCenter=true&width=700&lines=%24+.%2Fnabin+--status;systems+operational+%C2%B7+always+building" alt="Status" />
 
 **Muhammad Nabin** · The Tech Mortal · Dhaka, Bangladesh
+
+<img src="assets/banner.svg" alt="" width="100%" />
 
 </div>
