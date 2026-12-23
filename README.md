@@ -1,8 +1,4 @@
 <p align="center">
-  <img alt="MUHAMMAD NABIN — Robotics, Aviation, Embedded Systems" src="./assets/header.svg" width="100%">
-</p>
-
-<p align="center">
   <img alt="Muhammad Nabin — The Tech Mortal. Robotics, Aviation and Embedded Systems Researcher, Dhaka, Bangladesh." src="./assets/hero.svg" width="100%">
 </p>
 

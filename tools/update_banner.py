@@ -59,10 +59,39 @@ def fetch_stats():
                       "contributionTypes:[COMMIT,PULL_REQUEST,ISSUE,REPOSITORY])"
                       "{totalCount}}}", "variables": {"l": USER}}
         res = api("/graphql", token, graphql=q)
+        if res.get("errors") or not res.get("data"):
+            raise RuntimeError(f"GraphQL errors: {res.get('errors')}")
         stats["contributed"] = (res["data"]["user"]
                                 ["repositoriesContributedTo"]["totalCount"])
     except Exception as e:
-        print("contributed fetch failed:", e)
+        # Actions' GITHUB_TOKEN is an installation token and cannot read
+        # the GraphQL user field above, so fall back to REST search:
+        # distinct public repos across authored commits + issues/PRs.
+        print("contributed GraphQL failed, REST fallback:", e)
+        try:
+            repos_seen = set()
+            for page in range(1, 11):
+                res = api(f"/search/commits?q=author:{USER}"
+                          f"&per_page=100&page={page}", token)
+                repos_seen |= {i["repository"]["full_name"]
+                               for i in res["items"]}
+                if len(res["items"]) < 100:
+                    break
+            try:
+                for page in range(1, 11):
+                    res = api(f"/search/issues?q=author:{USER}"
+                              f"&per_page=100&page={page}", token)
+                    repos_seen |= {i["repository_url"].split("/repos/")[-1]
+                                   for i in res["items"]}
+                    if len(res["items"]) < 100:
+                        break
+            except Exception as e2:
+                print("contributed issues search failed:", e2)
+            if repos_seen:
+                stats["contributed"] = len(repos_seen)
+                print("contributed repos (REST):", sorted(repos_seen))
+        except Exception as e:
+            print("contributed fetch failed:", e)
     print("stats:", stats)
     return stats
 
@@ -80,7 +109,7 @@ def build(stats):
         cur = open(OUT).read()
         b64 = re.search(r"data:image/jpeg;base64,([A-Za-z0-9+/=]+)", cur).group(1)
 
-    W, H = 1000, 745
+    W, H = 1000, 810
     ORANGE = "#f45c1c"
     WHITE, GRAY, DIM = "#f0f6fc", "#9fb0c1", "#6e7b8a"
     X, XR = 436, 958          # right column left / right edges
@@ -131,16 +160,33 @@ def build(stats):
 
     body = []
     y = 52
+    name = "-> Muhammad Nabin"
+    steps = ";".join(f"{i * CW:.1f}" for i in range(len(name) + 1))
+    cursor_x = ";".join(f"{X + 9 * CW + i * CW:.1f}"
+                         for i in range(len(name) + 1))
+    typing = (
+        f'<clipPath id="typeclip"><rect x="{X + 9 * CW:.0f}" y="{y - 16}" '
+        f'height="22" width="0"><animate attributeName="width" '
+        f'values="{steps}" dur="2.4s" begin="0.4s" calcMode="discrete" '
+        f'fill="freeze"/></rect></clipPath>'
+        f'<g clip-path="url(#typeclip)">'
+        + text(X + 9 * CW, y, name, WHITE) + "</g>"
+        f'<rect x="{X + 9 * CW:.0f}" y="{y - 13}" width="8" height="16" '
+        f'fill="{ORANGE}"><animate attributeName="x" values="{cursor_x}" '
+        f'dur="2.4s" begin="0.4s" calcMode="discrete" fill="freeze"/>'
+        f'<animate attributeName="opacity" values="1;1;0;0" '
+        f'keyTimes="0;0.5;0.51;1" dur="1s" begin="2.8s" '
+        f'repeatCount="indefinite"/></rect>')
     body.append(text(X, y, "$ whoami", ORANGE)
-                + text(X + 9 * CW, y, "-> Muhammad Nabin", WHITE)
+                + typing
                 + f'<line x1="{X + 26 * CW:.0f}" y1="{y - 4}" x2="{XR}" y2="{y - 4}" '
                   f'stroke="{DIM}" stroke-width="1.4" stroke-dasharray="7 5"/>')
     for line in ['"Don\'t just use technology. Understand it.',
                  'Build it. Improve it. Create something',
                  'that didn\'t exist before."']:
-        y += 27
+        y += 29
         body.append(text(X, y, line, GRAY))
-    y += 38
+    y += 42
     body.append(text(X, y, "[!] Heads up!", ORANGE)
                 + text(X + 13.5 * CW, y, "These are personal projects.", WHITE))
     for line, fill in [
@@ -148,19 +194,19 @@ def build(stats):
             ("Something broken? Fork it. Fix it. Fly it.", WHITE),
             ("Here to learn? Build it, break it, ask me.", WHITE),
             ("Otherwise, enjoy the flight.", ORANGE)]:
-        y += 27
+        y += 29
         body.append(text(X, y, line, fill))
-    y += 40
+    y += 44
     for label, value in [
             ("Builds:", "Mortal DIV, TV-B-Gone, EchoBox, AI Journey"),
             ("Radios:", "Wi-Fi, BLE, Sub-GHz, LoRa"),
             ("Tools:", "ESP32, Arduino IDE, PlatformIO, VSCode"),
             ("Languages:", "C++, C, Python, TypeScript")]:
         body.append(leader(y, label, value))
-        y += 29
-    y += 12
+        y += 31
+    y += 14
     body.append(section(y, "Contact"))
-    y += 31
+    y += 33
     for label, value in [
             ("Email:", "muhammadnabin.dev@gmail.com"),
             ("Web:", "not available yet"),
@@ -168,16 +214,20 @@ def build(stats):
             ("Instagram:", "@naabin.__"),
             ("Facebook:", "@muhammadnabinn")]:
         body.append(leader(y, label, value))
-        y += 29
-    y += 12
+        y += 31
+    y += 14
     body.append(section(y, "GitHub Stats"))
-    y += 31
+    y += 33
     mid = 725
+    contrib = stats["contributed"]
     body.append(leader(y, "Repos:", fmt(stats["repos"]), xr=515)
-                + text(527, y, "{Contributed:", ORANGE)
-                + text(527 + 14 * CW, y, fmt(stats["contributed"]) + "}", WHITE)
+                + text(527, y, "{Contributed:" if isinstance(contrib, int)
+                       else "Contributed:", ORANGE)
+                + text(527 + 14 * CW, y,
+                       fmt(contrib) + ("}" if isinstance(contrib, int) else ""),
+                       WHITE)
                 + leader(y, "Stars:", fmt(stats["stars"]), x=mid))
-    y += 29
+    y += 31
     body.append(leader(y, "Commits:", fmt(stats["commits"]), xr=705)
                 + leader(y, "Followers:", fmt(stats["followers"]), x=mid))
 
@@ -205,7 +255,7 @@ def build(stats):
     <stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/>
   </linearGradient>
   <clipPath id="panel"><rect width="{W}" height="{H}" rx="16"/></clipPath>
-  <clipPath id="photo"><rect x="42" y="152" width="360" height="440" rx="18"/></clipPath>
+  <clipPath id="photo"><rect x="42" y="165" width="360" height="480" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#panel)">
   <rect width="{W}" height="{H}" fill="url(#bg)"/>
@@ -214,9 +264,9 @@ def build(stats):
   {nodes}
   <rect width="{W}" height="{H}" fill="url(#glowL)"/>
   <rect width="{W}" height="{H}" fill="url(#glowR)"/>
-  <rect x="34" y="144" width="376" height="456" rx="22" fill="{ORANGE}" opacity="0.14"/>
-  <image x="42" y="152" width="360" height="440" clip-path="url(#photo)" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{b64}"/>
-  <rect x="42" y="152" width="360" height="440" rx="18" fill="none" stroke="{ORANGE}" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="34" y="157" width="376" height="496" rx="22" fill="{ORANGE}" opacity="0.14"/>
+  <image x="42" y="165" width="360" height="480" clip-path="url(#photo)" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{b64}"/>
+  <rect x="42" y="165" width="360" height="480" rx="18" fill="none" stroke="{ORANGE}" stroke-opacity="0.65" stroke-width="1.6"/>
   <rect width="{W}" height="{H}" fill="url(#vig)"/>
   <rect width="{W}" height="{H}" fill="url(#scan)"/>
   <rect x="0" y="-100" width="{W}" height="100" fill="url(#scanbar)">
@@ -235,103 +285,6 @@ def build(stats):
 
 
 
-# --- dot-matrix LED header (5x7 letterforms, actual SVG dots) ---
-FONT = {
- "A": [".###.","#...#","#...#","#####","#...#","#...#","#...#"],
- "B": ["####.","#...#","#...#","####.","#...#","#...#","####."],
- "C": [".####","#....","#....","#....","#....","#....",".####"],
- "D": ["####.","#...#","#...#","#...#","#...#","#...#","####."],
- "E": ["#####","#....","#....","####.","#....","#....","#####"],
- "G": [".####","#....","#....","#.###","#...#","#...#",".###."],
- "H": ["#...#","#...#","#...#","#####","#...#","#...#","#...#"],
- "I": ["#####","..#..","..#..","..#..","..#..","..#..","#####"],
- "K": ["#...#","#..#.","#.#..","##...","#.#..","#..#.","#...#"],
- "L": ["#....","#....","#....","#....","#....","#....","#####"],
- "M": ["#...#","##.##","#.#.#","#.#.#","#...#","#...#","#...#"],
- "N": ["#...#","##..#","##..#","#.#.#","#..##","#..##","#...#"],
- "O": [".###.","#...#","#...#","#...#","#...#","#...#",".###."],
- "P": ["####.","#...#","#...#","####.","#....","#....","#...."],
- "R": ["####.","#...#","#...#","####.","#.#..","#..#.","#...#"],
- "S": [".####","#....","#....",".###.","....#","....#","####."],
- "T": ["#####","..#..","..#..","..#..","..#..","..#..","..#.."],
- "U": ["#...#","#...#","#...#","#...#","#...#","#...#",".###."],
- "V": ["#...#","#...#","#...#","#...#","#...#",".#.#.","..#.."],
- "W": ["#...#","#...#","#...#","#.#.#","#.#.#","##.##","#...#"],
- "Y": ["#...#","#...#",".#.#.","..#..","..#..","..#..","..#.."],
- " ": ["....."]*7, "·": [".....",".....",".....","..#..",".....",".....","....."],
-}
-
-def dot_text(text, cx, y, pitch, color_fn, dot):
-    units = len(text) * 6 - 1
-    x0 = cx - units * pitch / 2
-    out = []
-    for ci, ch in enumerate(text):
-        glyph = FONT.get(ch, FONT[" "])
-        for r, row in enumerate(glyph):
-            for c, px in enumerate(row):
-                if px == "#":
-                    x = x0 + (ci * 6 + c) * pitch
-                    yy = y + r * pitch
-                    out.append(dot(x, yy, color_fn(ci)))
-    return "".join(out)
-
-def build_header():
-    W, H, ORANGE = 1000, 300, "#f45c1c"
-    minor = "".join(
-        f'<circle cx="{x}" cy="{y}" r="1" fill="{ORANGE}" opacity="0.10"/>'
-        for x in range(22, W, 22) for y in range(22, H, 22))
-    major = "".join(
-        f'<line x1="{x}" y1="0" x2="{x}" y2="{H}" stroke="{ORANGE}" stroke-opacity="0.08"/>'
-        for x in range(0, W + 1, 88)) + "".join(
-        f'<line x1="0" y1="{y}" x2="{W}" y2="{y}" stroke="{ORANGE}" stroke-opacity="0.08"/>'
-        for y in range(0, H + 1, 88))
-    nodes = "".join(
-        f'<circle cx="{x}" cy="{y}" r="4.6" fill="{ORANGE}" opacity="0.10"/>'
-        f'<circle cx="{x}" cy="{y}" r="1.7" fill="{ORANGE}" opacity="0.45"/>'
-        for x in range(0, W + 1, 88) for y in range(0, H + 1, 88))
-    name = dot_text("MUHAMMAD NABIN", W/2, 62, 10.5,
-                    lambda i: ORANGE if i < 8 else "#f5f7fa",
-                    lambda x, y, col: f'<rect x="{x-3.4:.1f}" y="{y-3.4:.1f}" width="6.8" height="6.8" rx="1.4" fill="{col}"/>')
-    subs = ""
-    for i, line in enumerate(["ROBOTICS · AVIATION · EMBEDDED SYSTEMS",
-                              "DRONES · IOT · OPEN HARDWARE"]):
-        subs += dot_text(line, W/2, 178 + i * 42, 4.3,
-                         lambda i: "#c8d2dc",
-                         lambda x, y, col: f'<circle cx="{x:.1f}" cy="{y:.1f}" r="1.35" fill="{col}" opacity="0.85"/>')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="MUHAMMAD NABIN — Robotics, Aviation, Embedded Systems">
-<title>Muhammad Nabin</title>
-<defs>
-  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0d1117"/><stop offset="0.5" stop-color="#090d13"/><stop offset="1" stop-color="#12100e"/>
-  </linearGradient>
-  <radialGradient id="glow" cx="0.5" cy="0.42" r="0.55">
-    <stop offset="0" stop-color="{ORANGE}" stop-opacity="0.20"/><stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/>
-  </radialGradient>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1.4" fill="#000000" opacity="0.17"/>
-  </pattern>
-  <filter id="blur" x="-20%" y="-20%" width="140%" height="140%">
-    <feGaussianBlur stdDeviation="6"/>
-  </filter>
-  <clipPath id="panel"><rect width="{W}" height="{H}" rx="16"/></clipPath>
-</defs>
-<g clip-path="url(#panel)">
-  <rect width="{W}" height="{H}" fill="url(#bg)"/>
-  {major}{minor}{nodes}
-  <rect width="{W}" height="{H}" fill="url(#glow)"/>
-  <g filter="url(#blur)" opacity="0.75">{name}</g>
-  {name}
-  {subs}
-  <rect width="{W}" height="{H}" fill="url(#scan)"/>
-</g>
-<rect x="0.75" y="0.75" width="{W-1.5}" height="{H-1.5}" rx="16" fill="none" stroke="{ORANGE}" stroke-opacity="0.35" stroke-width="1.5"/>
-</svg>'''
-    out = os.path.join(ROOT, "assets", "header.svg")
-    with open(out, "w") as f:
-        f.write(svg)
-    print("header.svg bytes", len(svg))
-
 
 if __name__ == "__main__":
-    build_header()
     build(fetch_stats())
