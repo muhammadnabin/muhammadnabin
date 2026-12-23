@@ -7,7 +7,7 @@ banner. Run by .github/workflows/update-banner.yml on a daily schedule,
 so the numbers on the profile stay current. If the API is unreachable,
 falls back to the last known values below -- never invents numbers.
 
-Avatar art: assets/avatar.gif (animated: typing hands, eye blink, AI chatbot, drones),
+Avatar art: assets/avatar.gif (v5: typing, eye blink, Doctor Doom AI chatbot waving hi, drones; green/cyan/yellow theme),
 embedded as base64 so the SVG is self-contained.
 """
 import base64
@@ -23,7 +23,7 @@ OUT = os.path.join(ROOT, "assets", "hero.svg")
 # Last verified values (GitHub API, 2026-12-23: contributed 10 = 9 own
 # repos + BruceDevices/firmware, via unauthenticated public search).
 FALLBACK = {"repos": 10, "contributed": 10, "stars": 2,
-            "commits": 131, "followers": 4}
+            "commits": 135, "followers": 4}
 
 
 def api(path, token, graphql=None):
@@ -152,7 +152,8 @@ def build(stats):
         b64 = re.search(r"data:image/gif;base64,([A-Za-z0-9+/=]+)", cur).group(1)
 
     W, H = 1000, 810
-    ORANGE = "#f45c1c"
+    GREEN, CYAN, YELLOW = "#00e676", "#22d3ee", "#ffd60a"
+    ORANGE = GREEN  # primary theme colour (was orange)
     WHITE, GRAY, DIM = "#f0f6fc", "#9fb0c1", "#6e7b8a"
     X, XR = 436, 958          # right column left / right edges
     CW = 9.02                 # monospace char width at 15px
@@ -171,8 +172,9 @@ def build(stats):
         for j, y in enumerate(range(0, H + 1, 88)):
             bright = (i * 7 + j * 13) % 5 == 0
             r, op = (2.6, 0.85) if bright else (1.7, 0.45)
-            nodes += (f'<circle cx="{x}" cy="{y}" r="{r + 3.4}" fill="{ORANGE}" opacity="0.10"/>'
-                      f'<circle cx="{x}" cy="{y}" r="{r}" fill="{ORANGE}" opacity="{op}"/>')
+            nc = CYAN if bright else GREEN
+            nodes += (f'<circle cx="{x}" cy="{y}" r="{r + 3.4}" fill="{nc}" opacity="0.10"/>'
+                      f'<circle cx="{x}" cy="{y}" r="{r}" fill="{nc}" opacity="{op}"/>')
 
     def bracket(x, y, dx, dy):
         return (f'<path d="M {x + dx * 30} {y} L {x} {y} L {x} {y + dy * 30}" '
@@ -185,7 +187,7 @@ def build(stats):
                 f'text-anchor="{anchor}" {extra}>{s}</text>')
 
     def leader(y, label, value, x=X, xr=XR, value_fill=WHITE):
-        """Orange label, dotted leader, right-aligned value (screenshot style)."""
+        """Green label, dotted leader, right-aligned value (screenshot style)."""
         x1 = x + (len(label) + 1.6) * CW
         x2 = xr - len(value) * CW - 12
         dots = (f'<line x1="{x1:.0f}" y1="{y - 4}" x2="{x2:.0f}" y2="{y - 4}" '
@@ -214,7 +216,7 @@ def build(stats):
         f'<g clip-path="url(#typeclip)">'
         + text(X + 9 * CW, y, name, WHITE) + "</g>"
         f'<rect x="{X + 9 * CW:.0f}" y="{y - 13}" width="8" height="16" '
-        f'fill="{ORANGE}"><animate attributeName="x" values="{cursor_x}" '
+        f'fill="{YELLOW}"><animate attributeName="x" values="{cursor_x}" '
         f'dur="2.4s" begin="0.4s" calcMode="discrete" fill="freeze"/>'
         f'<animate attributeName="opacity" values="1;1;0;0" '
         f'keyTimes="0;0.5;0.51;1" dur="1s" begin="2.8s" '
@@ -229,13 +231,13 @@ def build(stats):
         y += 29
         body.append(text(X, y, line, GRAY))
     y += 42
-    body.append(text(X, y, "[!] Heads up!", ORANGE)
+    body.append(text(X, y, "[!] Heads up!", YELLOW)
                 + text(X + 13.5 * CW, y, "These are personal projects.", WHITE))
     for line, fill in [
             ("One person behind it all, not a company.", WHITE),
             ("Something broken? Fork it. Fix it. Fly it.", WHITE),
             ("Here to learn? Build it, break it, ask me.", WHITE),
-            ("Otherwise, enjoy the flight.", ORANGE)]:
+            ("Otherwise, enjoy the flight.", YELLOW)]:
         y += 29
         body.append(text(X, y, line, fill))
     y += 44
@@ -277,13 +279,13 @@ def build(stats):
 <title>Muhammad Nabin — The Tech Mortal</title>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#0d1117"/><stop offset="0.5" stop-color="#090d13"/><stop offset="1" stop-color="#12100e"/>
+    <stop offset="0" stop-color="#0a140e"/><stop offset="0.5" stop-color="#07100c"/><stop offset="1" stop-color="#0b1210"/>
   </linearGradient>
   <radialGradient id="glowL" cx="0.2" cy="0.52" r="0.42">
     <stop offset="0" stop-color="{ORANGE}" stop-opacity="0.30"/><stop offset="0.6" stop-color="{ORANGE}" stop-opacity="0.10"/><stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="glowR" cx="0.88" cy="0.08" r="0.45">
-    <stop offset="0" stop-color="{ORANGE}" stop-opacity="0.16"/><stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/>
+    <stop offset="0" stop-color="{CYAN}" stop-opacity="0.16"/><stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
   </radialGradient>
   <radialGradient id="vig" cx="0.5" cy="0.5" r="0.75">
     <stop offset="0.62" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.45"/>
@@ -292,9 +294,9 @@ def build(stats):
     <rect width="4" height="1.4" fill="#000000" opacity="0.17"/>
   </pattern>
   <linearGradient id="scanbar" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="{ORANGE}" stop-opacity="0"/>
-    <stop offset="0.5" stop-color="{ORANGE}" stop-opacity="0.14"/>
-    <stop offset="1" stop-color="{ORANGE}" stop-opacity="0"/>
+    <stop offset="0" stop-color="{CYAN}" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="{CYAN}" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="{CYAN}" stop-opacity="0"/>
   </linearGradient>
   <clipPath id="panel"><rect width="{W}" height="{H}" rx="16"/></clipPath>
   <clipPath id="photo"><rect x="42" y="165" width="360" height="480" rx="18"/></clipPath>
