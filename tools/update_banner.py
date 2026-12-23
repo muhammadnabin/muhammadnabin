@@ -20,9 +20,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TILE = os.path.join(ROOT, "assets", "avatar-tile.jpg")
 OUT = os.path.join(ROOT, "assets", "hero.svg")
 
-# Last verified values (GitHub API via connector, 2026-12-23).
-FALLBACK = {"repos": 10, "contributed": None, "stars": 2,
-            "commits": None, "followers": 4}
+# Last verified values (GitHub API, 2026-12-23: contributed 10 = 9 own
+# repos + BruceDevices/firmware, via unauthenticated public search).
+FALLBACK = {"repos": 10, "contributed": 10, "stars": 2,
+            "commits": 131, "followers": 4}
 
 
 def api(path, token, graphql=None):
@@ -37,6 +38,33 @@ def api(path, token, graphql=None):
         return json.load(r)
 
 
+def existing_stats():
+    """Stats baked into the current hero.svg ({} if unreadable).
+
+    Cumulative counts (contributed, commits) must never go backwards:
+    the Actions GITHUB_TOKEN is an installation token whose search
+    scope only sees this repo, so a token-authenticated search once
+    regenerated Contributed as 1, overwriting the correct 10.
+    """
+    import re
+    try:
+        cur = open(OUT).read()
+    except Exception:
+        return {}
+    found = {}
+    for label, key in [("Repos:", "repos"), ("Contributed:", "contributed"),
+                       ("Stars:", "stars"), ("Commits:", "commits"),
+                       ("Followers:", "followers")]:
+        # Value text follows the label, possibly after a dotted-leader
+        # <line .../> element (leader rows) or directly (Contributed).
+        m = re.search(re.escape(label)
+                      + r"</text>(?:<line[^>]*/>)?<text[^>]*>([0-9,]+)",
+                      cur)
+        if m:
+            found[key] = int(m.group(1).replace(",", ""))
+    return found
+
+
 def fetch_stats():
     stats = dict(FALLBACK)
     token = os.environ.get("GITHUB_TOKEN", "")
@@ -48,8 +76,11 @@ def fetch_stats():
         stats["stars"] = sum(r.get("stargazers_count", 0) for r in repos)
     except Exception as e:
         print("user/repos fetch failed:", e)
-    try:  # total commits authored (search API)
-        res = api(f"/search/commits?q=author:{USER}&per_page=1", token)
+    # Search API calls are deliberately UNAUTHENTICATED: public search
+    # sees all public repos, while the Actions installation token's
+    # search scope is limited to this repo (Contributed came back 1).
+    try:  # total commits authored (search API, public scope)
+        res = api(f"/search/commits?q=author:{USER}&per_page=1", "")
         stats["commits"] = res["total_count"]
     except Exception as e:
         print("commits fetch failed:", e)
@@ -72,7 +103,7 @@ def fetch_stats():
             repos_seen = set()
             for page in range(1, 11):
                 res = api(f"/search/commits?q=author:{USER}"
-                          f"&per_page=100&page={page}", token)
+                          f"&per_page=100&page={page}", "")
                 repos_seen |= {i["repository"]["full_name"]
                                for i in res["items"]}
                 if len(res["items"]) < 100:
@@ -80,7 +111,7 @@ def fetch_stats():
             try:
                 for page in range(1, 11):
                     res = api(f"/search/issues?q=author:{USER}"
-                              f"&per_page=100&page={page}", token)
+                              f"&per_page=100&page={page}", "")
                     repos_seen |= {i["repository_url"].split("/repos/")[-1]
                                    for i in res["items"]}
                     if len(res["items"]) < 100:
@@ -92,6 +123,17 @@ def fetch_stats():
                 print("contributed repos (REST):", sorted(repos_seen))
         except Exception as e:
             print("contributed fetch failed:", e)
+    # Monotonic guard: cumulative counts never overwrite a higher
+    # value already baked into hero.svg (rate limits / token scope
+    # can only undercount, never legitimately shrink these).
+    prev = existing_stats()
+    for key in ("contributed", "commits"):
+        old = prev.get(key)
+        if isinstance(old, int) and (not isinstance(stats.get(key), int)
+                                     or stats[key] < old):
+            print(f"{key}: keeping existing {old} over fetched "
+                  f"{stats.get(key)}")
+            stats[key] = old
     print("stats:", stats)
     return stats
 
