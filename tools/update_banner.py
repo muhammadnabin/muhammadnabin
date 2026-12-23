@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Regenerate assets/hero.svg for Muhammad Nabin's GitHub profile.
+"""Regenerate assets/hero-green-v5.svg for Muhammad Nabin's GitHub profile.
 
 Fetches live GitHub stats (public repos, contributed-to, total stars,
 total commits, followers) from the GitHub API and bakes them into the
@@ -7,8 +7,13 @@ banner. Run by .github/workflows/update-banner.yml on a daily schedule,
 so the numbers on the profile stay current. If the API is unreachable,
 falls back to the last known values below -- never invents numbers.
 
-Avatar art: assets/avatar.gif (v5: typing, eye blink, Doctor Doom AI chatbot waving hi, drones; green/cyan/yellow theme),
-embedded as base64 so the SVG is self-contained.
+Avatar art: v5 (typing, eye blink, Doctor Doom AI chatbot waving hi,
+drones; green/cyan/yellow theme). A GIF embedded in an SVG does not
+animate when GitHub serves the SVG as an <img> (camo), so the avatar
+frames are baked in as JPEGs stepped by SMIL opacity animation, which
+does animate in SVG-as-image. The asset was renamed hero-green-v5.svg
+because camo ignored the ?v=5 cache-bust query and kept serving the
+old orange hero.svg.
 """
 import base64
 import json
@@ -18,12 +23,13 @@ import urllib.request
 USER = "muhammadnabin"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TILE = os.path.join(ROOT, "assets", "avatar.gif")
-OUT = os.path.join(ROOT, "assets", "hero.svg")
+OUT = os.path.join(ROOT, "assets", "hero-green-v5.svg")
+LEGACY = os.path.join(ROOT, "assets", "hero.svg")  # kept in sync
 
 # Last verified values (GitHub API, 2026-12-23: contributed 10 = 9 own
 # repos + BruceDevices/firmware, via unauthenticated public search).
 FALLBACK = {"repos": 10, "contributed": 10, "stars": 2,
-            "commits": 135, "followers": 4}
+            "commits": 137, "followers": 4}
 
 
 def api(path, token, graphql=None):
@@ -47,9 +53,14 @@ def existing_stats():
     regenerated Contributed as 1, overwriting the correct 10.
     """
     import re
-    try:
-        cur = open(OUT).read()
-    except Exception:
+    cur = ""
+    for path in (OUT, LEGACY):
+        try:
+            cur = open(path).read()
+            break
+        except Exception:
+            continue
+    if not cur:
         return {}
     found = {}
     for label, key in [("Repos:", "repos"), ("Contributed:", "contributed"),
@@ -142,14 +153,58 @@ def fmt(n):
     return f"{n:,}" if isinstance(n, int) else "—"
 
 
+def avatar_frames():
+    """SMIL-stepped avatar frame stack (animates in SVG-as-image).
+
+    Locally, frames are extracted from assets/avatar.gif. In Actions
+    that file is not in the repo, so the existing frame stack is
+    reused verbatim from the current banner SVG.
+    """
+    import re
+    if not os.path.exists(TILE):
+        for path in (OUT, LEGACY):
+            try:
+                cur = open(path).read()
+            except Exception:
+                continue
+            m = re.search(r'<g id="avatar-frames">.*?</g>', cur, re.S)
+            if m:
+                return m.group(0)
+        raise RuntimeError("no avatar.gif and no frame stack to reuse")
+    import io
+    from PIL import Image
+    im = Image.open(TILE)
+    frames, durs = [], []
+    for i in range(im.n_frames):
+        im.seek(i)
+        durs.append(im.info.get("duration", 100))
+        buf = io.BytesIO()
+        im.convert("RGB").save(buf, "JPEG", quality=82)
+        frames.append(base64.b64encode(buf.getvalue()).decode())
+    total = sum(durs)
+    parts, t = [], 0
+    for i, (b64, d) in enumerate(zip(frames, durs)):
+        start, end = t / total, (t + d) / total
+        t += d
+        if i == 0:
+            values, keys = "1;0", f"0;{end:.4f}"
+        elif i == len(frames) - 1:
+            values, keys = "0;1", f"0;{start:.4f}"
+        else:
+            values, keys = "0;1;0", f"0;{start:.4f};{end:.4f}"
+        parts.append(
+            f'<image x="42" y="165" width="360" height="480" '
+            f'clip-path="url(#photo)" preserveAspectRatio="none" '
+            f'opacity="{1 if i == 0 else 0}" '
+            f'href="data:image/jpeg;base64,{b64}">'
+            f'<animate attributeName="opacity" values="{values}" '
+            f'keyTimes="{keys}" dur="{total / 1000:.2f}s" '
+            f'calcMode="discrete" repeatCount="indefinite"/></image>')
+    return '<g id="avatar-frames">' + "".join(parts) + "</g>"
+
+
 def build(stats):
-    if os.path.exists(TILE):
-        with open(TILE, "rb") as f:
-            b64 = base64.b64encode(f.read()).decode()
-    else:  # self-contained: reuse avatar embedded in current hero.svg
-        import re
-        cur = open(OUT).read()
-        b64 = re.search(r"data:image/gif;base64,([A-Za-z0-9+/=]+)", cur).group(1)
+    frames = avatar_frames()
 
     W, H = 1000, 810
     GREEN, CYAN, YELLOW = "#00e676", "#22d3ee", "#ffd60a"
@@ -309,7 +364,7 @@ def build(stats):
   <rect width="{W}" height="{H}" fill="url(#glowL)"/>
   <rect width="{W}" height="{H}" fill="url(#glowR)"/>
   <rect x="34" y="157" width="376" height="496" rx="22" fill="{ORANGE}" opacity="0.14"/>
-  <image x="42" y="165" width="360" height="480" clip-path="url(#photo)" preserveAspectRatio="none" href="data:image/gif;base64,{b64}"/>
+  {frames}
   <rect x="42" y="165" width="360" height="480" rx="18" fill="none" stroke="{ORANGE}" stroke-opacity="0.65" stroke-width="1.6"/>
   <rect width="{W}" height="{H}" fill="url(#vig)"/>
   <rect width="{W}" height="{H}" fill="url(#scan)"/>
@@ -323,9 +378,10 @@ def build(stats):
 {chr(10).join(body)}
 </g>
 </svg>'''
-    with open(OUT, "w") as f:
-        f.write(svg)
-    print("hero.svg bytes", len(svg), "height", H, "last text y", y)
+    for path in (OUT, LEGACY):
+        with open(path, "w") as f:
+            f.write(svg)
+    print("hero-green-v5.svg bytes", len(svg), "height", H, "last text y", y)
 
 
 
