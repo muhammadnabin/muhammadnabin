@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Muhammad Nabin — The Tech Mortal. Robotics, Aviation and Embedded Systems Researcher, Dhaka, Bangladesh." src="./assets/hero.svg" width="100%">
+  <img alt="Muhammad Nabin — The Tech Mortal. Robotics, Aviation and Embedded Systems Researcher, Dhaka, Bangladesh." src="./assets/hero.svg?v=5" width="100%">
 </p>
 
 <div align="center">
