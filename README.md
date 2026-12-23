@@ -1,8 +1,20 @@
 <p align="center">
+  <img alt="MUHAMMAD NABIN — Robotics, Aviation, Embedded Systems" src="./assets/header.svg" width="100%">
+</p>
+
+<p align="center">
   <img alt="Muhammad Nabin — The Tech Mortal. Robotics, Aviation and Embedded Systems Researcher, Dhaka, Bangladesh." src="./assets/hero.svg" width="100%">
 </p>
 
-I build flying machines and the electronics that run them — autonomous and racing drones, fixed-wing aircraft, and custom embedded hardware — and I've been doing it since 2018, from Dhaka, Bangladesh. Most of what's here started as a question I couldn't leave alone: how does this actually work, and can I build a better one?
+<div align="center">
+
+**Robotics, aviation & embedded systems** — researched, built and flown from Dhaka, Bangladesh.
+
+Since 2018: autonomous & racing drones, fixed-wing aircraft, and the custom RF and embedded hardware that runs them.
+
+Every project here starts with one question — *how does this actually work, and can I build it better?*
+
+</div>
 
 <p align="center">
   <img alt="Espressif ESP32" title="ESP32" src="https://cdn.simpleicons.org/espressif/f45c1c" width="34" height="34">&nbsp;&nbsp;
