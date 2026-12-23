@@ -7,7 +7,7 @@ banner. Run by .github/workflows/update-banner.yml on a daily schedule,
 so the numbers on the profile stay current. If the API is unreachable,
 falls back to the last known values below -- never invents numbers.
 
-Avatar art: assets/avatar-tile.jpg (his cartoon avatar hacking scene),
+Avatar art: assets/avatar.gif (animated: typing hands, eye blink, AI chatbot, drones),
 embedded as base64 so the SVG is self-contained.
 """
 import base64
@@ -17,7 +17,7 @@ import urllib.request
 
 USER = "muhammadnabin"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TILE = os.path.join(ROOT, "assets", "avatar-tile.jpg")
+TILE = os.path.join(ROOT, "assets", "avatar.gif")
 OUT = os.path.join(ROOT, "assets", "hero.svg")
 
 # Last verified values (GitHub API, 2026-12-23: contributed 10 = 9 own
@@ -149,7 +149,7 @@ def build(stats):
     else:  # self-contained: reuse avatar embedded in current hero.svg
         import re
         cur = open(OUT).read()
-        b64 = re.search(r"data:image/jpeg;base64,([A-Za-z0-9+/=]+)", cur).group(1)
+        b64 = re.search(r"data:image/gif;base64,([A-Za-z0-9+/=]+)", cur).group(1)
 
     W, H = 1000, 810
     ORANGE = "#f45c1c"
@@ -307,7 +307,7 @@ def build(stats):
   <rect width="{W}" height="{H}" fill="url(#glowL)"/>
   <rect width="{W}" height="{H}" fill="url(#glowR)"/>
   <rect x="34" y="157" width="376" height="496" rx="22" fill="{ORANGE}" opacity="0.14"/>
-  <image x="42" y="165" width="360" height="480" clip-path="url(#photo)" preserveAspectRatio="xMidYMid slice" href="data:image/jpeg;base64,{b64}"/>
+  <image x="42" y="165" width="360" height="480" clip-path="url(#photo)" preserveAspectRatio="none" href="data:image/gif;base64,{b64}"/>
   <rect x="42" y="165" width="360" height="480" rx="18" fill="none" stroke="{ORANGE}" stroke-opacity="0.65" stroke-width="1.6"/>
   <rect width="{W}" height="{H}" fill="url(#vig)"/>
   <rect width="{W}" height="{H}" fill="url(#scan)"/>
