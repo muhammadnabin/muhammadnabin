@@ -308,7 +308,6 @@ def build(stats):
     y += 33
     for label, value in [
             ("Email:", "muhammadnabin.dev@gmail.com"),
-            ("Web:", "not available yet"),
             ("YouTube:", "@TheTechMortal"),
             ("Instagram:", "@naabin.__"),
             ("Facebook:", "@muhammadnabinn")]:
