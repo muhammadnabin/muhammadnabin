@@ -1,28 +1,26 @@
 <p align="center">
-  <img alt="Muhammad Nabin — The Tech Mortal. Robotics, Aviation and Embedded Systems Researcher, Dhaka, Bangladesh." src="./assets/hero-green-v5.svg" width="100%">
+  <picture><img alt="Muhammad Nabin — The Tech Mortal. Robotics, Aviation and Embedded Systems Researcher, Dhaka, Bangladesh." src="./assets/hero-green-v5.svg" width="100%"></picture>
 </p>
 
 <div align="center">
 
-**Robotics, aviation & embedded systems** — researched, built and flown from Dhaka, Bangladesh.
+I work across **robotics, aviation, and embedded systems** in Dhaka, Bangladesh.
 
-Since 2018: autonomous & racing drones, fixed-wing aircraft, and the custom RF and embedded hardware that runs them.
-
-Every project here starts with one question — *how does this actually work, and can I build it better?*
+Since 2018, I’ve built autonomous and racing drones, fixed-wing aircraft, and the custom radio links and onboard electronics that control them.
 
 </div>
 
 <p align="center">
-  <img alt="Espressif ESP32" title="ESP32" src="https://cdn.simpleicons.org/espressif/00e676" width="34" height="34">&nbsp;&nbsp;
-  <img alt="Arduino" title="Arduino" src="https://cdn.simpleicons.org/arduino/22d3ee" width="34" height="34">&nbsp;&nbsp;
-  <img alt="Raspberry Pi" title="Raspberry Pi" src="https://cdn.simpleicons.org/raspberrypi/ffd60a" width="34" height="34">&nbsp;&nbsp;
-  <img alt="STMicroelectronics" title="STM32" src="https://cdn.simpleicons.org/stmicroelectronics/00e676" width="34" height="34">&nbsp;&nbsp;
-  <img alt="Python" title="Python" src="https://cdn.simpleicons.org/python/22d3ee" width="34" height="34">&nbsp;&nbsp;
-  <img alt="C++" title="C++" src="https://cdn.simpleicons.org/cplusplus/ffd60a" width="34" height="34">&nbsp;&nbsp;
-  <img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/00e676" width="34" height="34">&nbsp;&nbsp;
-  <img alt="TypeScript" title="TypeScript" src="https://cdn.simpleicons.org/typescript/22d3ee" width="34" height="34">&nbsp;&nbsp;
-  <img alt="PlatformIO" title="PlatformIO" src="https://cdn.simpleicons.org/platformio/ffd60a" width="34" height="34">&nbsp;&nbsp;
-  <img alt="Git" title="Git" src="https://cdn.simpleicons.org/git/00e676" width="34" height="34">
+  <picture><img alt="Espressif ESP32" title="ESP32" src="https://cdn.simpleicons.org/espressif/00e676" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="Arduino" title="Arduino" src="https://cdn.simpleicons.org/arduino/22d3ee" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="Raspberry Pi" title="Raspberry Pi" src="https://cdn.simpleicons.org/raspberrypi/ffd60a" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="STMicroelectronics" title="STM32" src="https://cdn.simpleicons.org/stmicroelectronics/00e676" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="Python" title="Python" src="https://cdn.simpleicons.org/python/22d3ee" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="C++" title="C++" src="https://cdn.simpleicons.org/cplusplus/ffd60a" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="Rust" title="Rust" src="https://cdn.simpleicons.org/rust/00e676" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="TypeScript" title="TypeScript" src="https://cdn.simpleicons.org/typescript/22d3ee" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="PlatformIO" title="PlatformIO" src="https://cdn.simpleicons.org/platformio/ffd60a" width="34" height="34"></picture>&nbsp;&nbsp;
+  <picture><img alt="Git" title="Git" src="https://cdn.simpleicons.org/git/00e676" width="34" height="34"></picture>
 </p>
 
 <p align="center">
