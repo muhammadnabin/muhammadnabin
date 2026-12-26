@@ -9,9 +9,14 @@ on:
       - main
     paths-ignore:
       - "assets/hero-green-v5.svg"
+      - "assets/hero.svg"
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-profile-banner
+  cancel-in-progress: false
 
 jobs:
   update-banner:
@@ -35,5 +40,6 @@ jobs:
             echo "No stats change."
           else
             git commit -m "Update banner GitHub stats"
+            git pull --rebase origin main
             git push
           fi
